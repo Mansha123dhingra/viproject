@@ -1,0 +1,14 @@
+{
+  "portalUrl": "https://snoc-unifieddashboard.vodafoneidea.com",
+  "username": "avnish.kumar@vodafoneidea.com",
+  "password": "",
+  "sessionToken": "",
+  "cookies": "",
+  "circle": "RAJ",
+  "reportType": "IP_REPORT",
+  "frequency": "DAILY",
+  "autoSyncIntervalMinutes": 60,
+  "lastSyncTime": "2026-09-09T17:37:53.842Z",
+  "lastSyncStatus": "INITIALIZED",
+  "autoReconnect": true
+}

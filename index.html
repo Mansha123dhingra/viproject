@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Vi SNOC Network Operations &amp; Topology Intelligence</title>
+  <meta name="description" content="Vodafone Idea Service Network Operations Center (SNOC) Topology, Capacity, and Performance Intelligence Platform.">
+  <link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    
+    <!-- Left Command Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-mark">
+          <svg width="22" height="18" viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 12 L38 68 L60 12 L46 12 L36 44 L26 12 Z" fill="#E63946" />
+            <rect x="68" y="28" width="12" height="40" rx="2" fill="#E63946" />
+            <circle cx="74" cy="16" r="7" fill="#F4A261" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Vi SNOC</span>
+          <span class="brand-subtitle">Rajasthan NOC Deck</span>
+        </div>
+      </div>
+
+      <div class="sidebar-meta">
+        <div class="meta-row">
+          <span class="meta-label">Domain</span>
+          <span class="meta-val highlight-red">RJ CIRCLE</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Engine</span>
+          <span class="meta-val">VIL-TELEMETRY-v4.2</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Status</span>
+          <span class="meta-val text-green"><span class="pulse-indicator-inline"></span> LIVE SYNC</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">OPERATIONS &amp; TOPOLOGY</div>
+
+        <button class="nav-item tab-btn active" data-tab="topology">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+          </div>
+          <span class="nav-label">Topology Canvas</span>
+          <span class="nav-badge">Canvas</span>
+        </button>
+
+        <button class="nav-item tab-btn nav-alert-btn" data-tab="alerts">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"></polygon><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+          <span class="nav-label">&gt;90% Saturation Desk</span>
+          <span class="nav-badge badge-critical" id="tab-alerts-count">38</span>
+        </button>
+
+        <div class="nav-group-label">ANALYTICS &amp; TELEMETRY</div>
+
+        <button class="nav-item tab-btn" data-tab="categories">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          </div>
+          <span class="nav-label">7 Network Categories</span>
+          <span class="nav-badge">7 Views</span>
+        </button>
+
+        <button class="nav-item tab-btn" data-tab="qos">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          </div>
+          <span class="nav-label">QoS &amp; Accedian</span>
+          <span class="nav-badge">24h Radar</span>
+        </button>
+
+        <button class="nav-item tab-btn" data-tab="table">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line></svg>
+          </div>
+          <span class="nav-label">Link Inventory Grid</span>
+          <span class="nav-badge">Raw Data</span>
+        </button>
+
+        <div class="nav-group-label">BRIDGE &amp; INTEGRATIONS</div>
+
+        <button class="nav-item tab-btn" data-tab="portal">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+          </div>
+          <span class="nav-label">SNOC Portal Sync</span>
+          <span class="nav-badge">Bridge</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="portal-status-card">
+          <div class="portal-status-header">
+            <span class="status-dot-active"></span>
+            <span class="portal-status-title">SNOC Ingest Pipeline</span>
+          </div>
+          <div class="portal-status-sub">snoc-unifieddashboard</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Viewport Workstation Area -->
+    <div class="main-viewport">
+      
+      <!-- Top Control & Header Bar -->
+      <header class="top-control-bar">
+        <div class="bar-left">
+          <div class="breadcrumb">
+            <span class="bc-root">VODAFONE IDEA</span>
+            <span class="bc-sep">/</span>
+            <span class="bc-section">RAJASTHAN NOC</span>
+            <span class="bc-sep">/</span>
+            <span class="bc-active">TOPOLOGY &amp; CAPACITY CONTROL</span>
+          </div>
+        </div>
+
+        <div class="bar-right">
+          <!-- Critical Saturation Banner Trigger -->
+          <button class="top-pill-btn pill-critical" id="btn-top-alert-pill" onclick="document.querySelector('[data-tab=alerts]').click()">
+            <span class="pulse-beacon-red"></span>
+            <span id="top-alert-text">38 High Priority Alerts (>90% Cap)</span>
+          </button>
+
+          <div class="top-pill-btn pill-status">
+            <span class="status-dot-green"></span>
+            <span>467 Telemetry Vectors</span>
+          </div>
+
+          <button class="btn btn-primary btn-sm" id="btn-quick-sync" onclick="document.querySelector('[data-tab=portal]').click()">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            Sync Portal
+          </button>
+        </div>
+      </header>
+
+      <!-- 5-Cell Technical HUD Metrics Strip -->
+      <section class="hud-strip">
+        <div class="hud-cell">
+          <div class="hud-cell-header">
+            <span class="hud-label">PROVISIONED CAPACITY</span>
+            <span class="hud-tag">AGGREGATE</span>
+          </div>
+          <div class="hud-value text-red" id="hud-total-capacity">11.55 Tbps</div>
+          <div class="hud-sub">Rajasthan Core &amp; Aggregator Trunks</div>
+        </div>
+
+        <div class="hud-cell cell-alert">
+          <div class="hud-cell-header">
+            <span class="hud-label text-red">>90% SATURATION ALERTS</span>
+            <span class="hud-tag tag-red">CRITICAL</span>
+          </div>
+          <div class="hud-value text-red" id="hud-critical-alerts">38</div>
+          <div class="hud-sub text-red">High-Priority Trunk Saturation Breaches</div>
+        </div>
+
+        <div class="hud-cell">
+          <div class="hud-cell-header">
+            <span class="hud-label">ACTIVE NODE ROUTERS</span>
+            <span class="hud-tag">NODES</span>
+          </div>
+          <div class="hud-value text-green" id="hud-total-routers">179</div>
+          <div class="hud-sub">Core, AGG, Pre-AGG &amp; Access Routers</div>
+        </div>
+
+        <div class="hud-cell">
+          <div class="hud-cell-header">
+            <span class="hud-label">INTERCONNECT CIRCUITS</span>
+            <span class="hud-tag">LINKS</span>
+          </div>
+          <div class="hud-value text-blue" id="hud-total-links">467</div>
+          <div class="hud-sub">Direct Fibre &amp; LAG Trunks Profiled</div>
+        </div>
+
+        <div class="hud-cell">
+          <div class="hud-cell-header">
+            <span class="hud-label">ULTRA TRUNKS (>=100G)</span>
+            <span class="hud-tag">BACKBONE</span>
+          </div>
+          <div class="hud-value text-violet" id="hud-high-trunks">86</div>
+          <div class="hud-sub">100G &bull; 200G &bull; 300G Optical Paths</div>
+        </div>
+      </section>
+
+      <!-- Global Filter & Query Matrix -->
+      <div class="filter-strip">
+        <div class="search-input-wrapper">
+          <svg class="search-icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="global-search" class="search-input" placeholder="Search Router (e.g. RJJPRVIJ), Interface, Domain or Description..." />
+        </div>
+
+        <div class="filter-controls">
+          <div class="select-wrapper">
+            <label class="select-label">Network</label>
+            <select class="custom-select" id="filter-network">
+              <option value="ALL">All Network Types</option>
+              <option value="Pre-AGG">Pre-AGG</option>
+              <option value="Circle Core">Circle Core</option>
+              <option value="Circle Aggregation">Circle Aggregation</option>
+              <option value="Access">Access</option>
+              <option value="VGW/DCGW">VGW/DCGW</option>
+              <option value="CEN">CEN</option>
+              <option value="VGW">VGW</option>
+              <option value="OSS">OSS</option>
+              <option value="PACO">PACO</option>
+            </select>
+          </div>
+
+          <div class="select-wrapper">
+            <label class="select-label">Layer</label>
+            <select class="custom-select" id="filter-layer">
+              <option value="ALL">All Layers</option>
+              <option value="CORE">Core (Circle / CPE)</option>
+              <option value="AGG">Aggregation (AGG)</option>
+              <option value="PREAGG">Pre-Aggregation (PreAgg)</option>
+              <option value="ACCESS">Access</option>
+            </select>
+          </div>
+
+          <div class="select-wrapper">
+            <label class="select-label">Domain</label>
+            <select class="custom-select" id="filter-domain">
+              <option value="ALL">All Domains</option>
+              <option value="IPCEN">IPCEN</option>
+              <option value="IPDCGW">IPDCGW</option>
+              <option value="IPMPLS">IPMPLS</option>
+              <option value="IPCPE">IPCPE</option>
+            </select>
+          </div>
+
+          <div class="select-wrapper">
+            <label class="select-label">City Hub</label>
+            <select class="custom-select" id="filter-city">
+              <option value="ALL">All City Hubs</option>
+              <option value="JPR">Jaipur (JPR)</option>
+              <option value="JDH">Jodhpur (JDH)</option>
+              <option value="ALW">Alwar (ALW)</option>
+              <option value="KOT">Kota (KOT)</option>
+              <option value="BKN">Bikaner (BKN)</option>
+              <option value="AJM">Ajmer (AJM)</option>
+              <option value="SKR">Sikar (SKR)</option>
+              <option value="CHR">Churu (CHR)</option>
+              <option value="BHP">Bharatpur (BHP)</option>
+              <option value="SWM">Sawai Madhopur (SWM)</option>
+              <option value="JLW">Jhalawar (JLW)</option>
+              <option value="PLI">Pali (PLI)</option>
+              <option value="DAU">Dausa (DAU)</option>
+              <option value="TNK">Tonk (TNK)</option>
+              <option value="NGR">Nagaur (NGR)</option>
+            </select>
+          </div>
+
+          <button class="btn btn-secondary btn-sm" id="btn-reset-filters">
+            Reset
+          </button>
+        </div>
+      </div>
+
+      <!-- Workspace Panes -->
+      <main class="workspace-area">
+        
+        <!-- 1. TOPOLOGY GRAPH PANE -->
+        <div class="tab-pane active" id="pane-topology">
+          <div class="topology-layout">
+            <div class="canvas-viewport">
+              <div class="canvas-header-bar">
+                <div class="canvas-title-group">
+                  <span class="status-indicator-live"></span>
+                  <span class="canvas-title">Rajasthan Circle Carrier Mesh Topology Viewport</span>
+                </div>
+                <div class="canvas-tools">
+                  <button class="btn-canvas-tool" id="btn-graph-zoom-in" title="Zoom In">+</button>
+                  <button class="btn-canvas-tool" id="btn-graph-zoom-out" title="Zoom Out">-</button>
+                  <button class="btn-canvas-tool" id="btn-graph-fit" title="Fit Network">Fit Mesh</button>
+                </div>
+              </div>
+
+              <!-- Canvas element -->
+              <div id="network-canvas" class="vis-canvas-container"></div>
+
+              <!-- Technical HUD Legend Overlay -->
+              <div class="canvas-hud-legend">
+                <div class="hud-legend-title">TOPOLOGY LEGEND &amp; SPEED RATINGS</div>
+                <div class="hud-legend-grid">
+                  <div class="legend-row">
+                    <span class="legend-dot dot-core"></span>
+                    <span class="legend-text">Core Node (SAR/NSR)</span>
+                  </div>
+                  <div class="legend-row">
+                    <span class="legend-dot dot-agg"></span>
+                    <span class="legend-text">Aggregation Node (AGR)</span>
+                  </div>
+                  <div class="legend-row">
+                    <span class="legend-dot dot-preagg"></span>
+                    <span class="legend-text">Pre-Aggregation (PAR)</span>
+                  </div>
+                  <div class="legend-row">
+                    <span class="legend-dot dot-access"></span>
+                    <span class="legend-text">Access Node (ACR)</span>
+                  </div>
+                  <div class="legend-divider"></div>
+                  <div class="legend-row">
+                    <span class="legend-bar bar-critical"></span>
+                    <span class="legend-text text-red font-bold">&gt;90% Critical Breached</span>
+                  </div>
+                  <div class="legend-row">
+                    <span class="legend-bar bar-100g"></span>
+                    <span class="legend-text">100G - 300G Optical Trunk</span>
+                  </div>
+                  <div class="legend-row">
+                    <span class="legend-bar bar-10g"></span>
+                    <span class="legend-text">10G - 40G Backhaul Line</span>
+                  </div>
+                  <div class="legend-row">
+                    <span class="legend-bar bar-1g"></span>
+                    <span class="legend-text">1G Access Line</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Side Node Inspector Panel -->
+            <aside class="node-inspector-drawer" id="node-inspector">
+              <div class="inspector-header">
+                <span class="inspector-title">TELEMETRY INSPECTOR</span>
+                <span class="inspector-badge">AWAITING NODE</span>
+              </div>
+              <div class="inspector-empty-state">
+                <div class="empty-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E63946" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </div>
+                <div class="empty-state-title">Select Node in Canvas</div>
+                <div class="empty-state-desc">Click any router node on the mesh canvas to inspect its live link configurations, peer connections, and bandwidth metrics.</div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- 2. DESIGNATED 90%+ SATURATION ALERT DESK -->
+        <div class="tab-pane" id="pane-alerts">
+          <div class="alerts-workspace">
+            <!-- Alert Saturation Radar Card -->
+            <div class="panel-card highlight-critical">
+              <div class="panel-header">
+                <div class="panel-header-title">
+                  <div class="pulse-beacon-red"></div>
+                  <span class="text-red font-bold">Critical Capacity Saturation Radar (&gt;90% Saturation Breach Limits)</span>
+                </div>
+                <span class="panel-tag tag-red">&gt;90% THRESHOLD INCIDENTS</span>
+              </div>
+              <div class="chart-box" style="height: 240px;">
+                <canvas id="chart-90pct-threshold"></canvas>
+              </div>
+            </div>
+
+            <!-- Dynamic Alerts View Container -->
+            <div id="alerts-desk-container"></div>
+          </div>
+        </div>
+
+        <!-- 3. ALL 7 CATEGORY REPRESENTATIONS PANE -->
+        <div class="tab-pane" id="pane-categories">
+          <div class="category-workspace">
+            <div class="section-title-bar">
+              <div>
+                <h2 class="section-heading">Dedicated Visual Representations for All 7 Network Categories</h2>
+                <div class="section-sub">Network, Circle, Layer, Router Backbone, Domain, Node Type, and Physical Interface Breakdown</div>
+              </div>
+            </div>
+
+            <div class="category-charts-grid">
+              
+              <!-- 1. Network Category -->
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">01</span>
+                    <span class="panel-name">Network Category (`A-Network`)</span>
+                  </div>
+                  <span class="panel-tag">Pre-AGG &bull; Core &bull; AGG &bull; CEN &bull; VGW</span>
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-category-network"></canvas>
+                </div>
+              </div>
+
+              <!-- 2. Circle Hubs -->
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">02</span>
+                    <span class="panel-name">Circle &amp; Regional Hubs (`A-Circle` + City)</span>
+                  </div>
+                  <span class="panel-tag">Jaipur &bull; Jodhpur &bull; Alwar &bull; Kota</span>
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-category-circle"></canvas>
+                </div>
+              </div>
+
+              <!-- 3. Layer Breakdown -->
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">03</span>
+                    <span class="panel-name">Layer Category (`A-Layer` vs `Layer`)</span>
+                  </div>
+                  <span class="panel-tag">Core vs AGG vs PreAgg vs Access</span>
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-category-layer"></canvas>
+                </div>
+              </div>
+
+              <!-- 4. Router Backbone -->
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">04</span>
+                    <span class="panel-name">Router Category (`A-Router` Node Density)</span>
+                  </div>
+                  <span class="panel-tag">Top Backbone Core Nodes</span>
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-category-router"></canvas>
+                </div>
+              </div>
+
+              <!-- 5. Domain Category -->
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">05</span>
+                    <span class="panel-name">Domain Category (`NEDOMAIN(Corrected)`)</span>
+                  </div>
+                  <span class="panel-tag">IPCEN &bull; IPDCGW &bull; IPMPLS &bull; IPCPE</span>
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-category-domain"></canvas>
+                </div>
+              </div>
+
+              <!-- 6. Node Device Type -->
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">06</span>
+                    <span class="panel-name">Node Device Type (`Node Type`)</span>
+                  </div>
+                  <span class="panel-tag">Router vs Switch vs Gateway</span>
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-category-nodetype"></canvas>
+                </div>
+              </div>
+
+              <!-- 7. Physical Interface -->
+              <div class="panel-card full-width">
+                <div class="panel-header">
+                  <div class="panel-header-title">
+                    <span class="panel-index">07</span>
+                    <span class="panel-name">Physical Interface Category (`A-Interface`)</span>
+                  </div>
+                  <span class="panel-tag">HundredGigE &bull; TenGigE &bull; xgei &bull; smartgroup &bull; ae</span>
+                </div>
+                <div class="chart-box" style="height: 260px;">
+                  <canvas id="chart-category-interface"></canvas>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. QOS & ACCEDIAN TELEMETRY PANE -->
+        <div class="tab-pane" id="pane-qos">
+          <div class="qos-workspace">
+            <div class="panel-card full-width">
+              <div class="panel-header">
+                <div>
+                  <div class="panel-header-title">
+                    <span class="status-indicator-live"></span>
+                    <span class="panel-name">24-Hour Peak Utilization &amp; Accedian Latency Profile</span>
+                  </div>
+                  <div class="panel-desc">Real-time telemetry matching SNOC daily reports (`IP_COMBINED_RAJ_Peak_Utilization_DAILY.zip` &amp; `Accedian_Latency`)</div>
+                </div>
+                <span class="panel-tag tag-green">TELEMETRY NOMINAL</span>
+              </div>
+              <div class="chart-box" style="height: 280px;">
+                <canvas id="chart-qos-telemetry"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. RAW LINK INVENTORY GRID PANE -->
+        <div class="tab-pane" id="pane-table">
+          <div id="table-container"></div>
+        </div>
+
+        <!-- 6. PORTAL CONNECTOR BRIDGE PANE -->
+        <div class="tab-pane" id="pane-portal">
+          <div id="portal-container"></div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>

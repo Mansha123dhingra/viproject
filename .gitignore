@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.venv/
+temp_downloads/
+.DS_Store
